@@ -1,0 +1,39 @@
+name: Sync published stable documentation
+on:
+  workflow_run:
+    workflows: [Publish validated WSystemX 0.5.0]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Document only the published and verified stable release
+        run: |
+          $release = gh api repos/FelipeWelter/WSystemX-Releases/releases/tags/v0.5.0 | ConvertFrom-Json
+          $installer = @($release.assets | Where-Object name -eq 'WSystemX-v0.5.0-win-x64-Setup.exe')
+          if ($LASTEXITCODE -or $release.draft -or $release.prerelease -or $installer.Count -ne 1 -or $installer[0].digest -cne 'sha256:28b3c5eb78b3e6b0aceea19f08b085fa5154ab7689010ec66f42b1ccacd7c353') { throw 'Verified stable release not published.' }
+          $readme = [IO.File]::ReadAllText((Join-Path $PWD 'README.md'))
+          $readme = [regex]::Replace($readme, '^> \*\*v0\.5\.0:\*\*[^\r\n]*\r?\n\r?\n', '')
+          $readme = $readme.Replace('v0.4.0','v0.5.0').Replace('112.542.807','112.983.673').Replace('a6fc9b7ba3ac1b73d5430abd4626592cc9fd31fa02b2636edf1577de3fb08a73','28b3c5eb78b3e6b0aceea19f08b085fa5154ab7689010ec66f42b1ccacd7c353')
+          [IO.File]::WriteAllText((Join-Path $PWD 'README.md'),$readme)
+          git diff --quiet -- README.md
+          if ($LASTEXITCODE -eq 0) { exit 0 }
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md
+          git commit -m 'Documenta publicação estável WSystemX 0.5.0'
+          if ($LASTEXITCODE) { throw 'Documentation commit failed.' }
+          git push origin HEAD:main
+          if ($LASTEXITCODE) { throw 'Documentation push failed.' }
