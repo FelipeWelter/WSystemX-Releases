@@ -8,16 +8,16 @@ Este é o **repositório público oficial de distribuição**. O código-fonte e
 
 ## Versão atual
 
-**WSystemX v0.4.0 — Estável**
+**WSystemX v0.5.0 — Estável**
 
-[**Baixar instalador Windows x64**](https://github.com/FelipeWelter/WSystemX-Releases/releases/download/v0.4.0/WSystemX-v0.4.0-win-x64-Setup.exe) · [Notas e arquivos da versão](https://github.com/FelipeWelter/WSystemX-Releases/releases/tag/v0.4.0) · [SHA256SUMS.txt](https://github.com/FelipeWelter/WSystemX-Releases/releases/download/v0.4.0/SHA256SUMS.txt)
+[**Baixar instalador Windows x64**](https://github.com/FelipeWelter/WSystemX-Releases/releases/download/v0.5.0/WSystemX-v0.5.0-win-x64-Setup.exe) · [Notas e arquivos da versão](https://github.com/FelipeWelter/WSystemX-Releases/releases/tag/v0.5.0) · [SHA256SUMS.txt](https://github.com/FelipeWelter/WSystemX-Releases/releases/download/v0.5.0/SHA256SUMS.txt)
 
 <details>
 <summary>Detalhes do instalador e verificação SHA-256</summary>
 
-- **Arquivo:** `WSystemX-v0.4.0-win-x64-Setup.exe`
-- **Tamanho:** 112.542.807 bytes
-- **SHA-256:** `a6fc9b7ba3ac1b73d5430abd4626592cc9fd31fa02b2636edf1577de3fb08a73`
+- **Arquivo:** `WSystemX-v0.5.0-win-x64-Setup.exe`
+- **Tamanho:** 112.983.673 bytes
+- **SHA-256:** `28b3c5eb78b3e6b0aceea19f08b085fa5154ab7689010ec66f42b1ccacd7c353`
 - **Distribuição:** instalador Windows x64; o runtime .NET é incluído no pacote.
 
 </details>
@@ -72,7 +72,7 @@ O atualizador verifica a origem HTTPS, o tamanho e o **SHA-256** do instalador. 
 
 ## Segurança e integridade
 
-O instalador **v0.4.0 não possui assinatura digital Authenticode**. Essa funcionalidade foi adiada; portanto, o Windows pode apresentar avisos de reputação ou confirmação. Não desative as proteções do Windows para instalar o aplicativo.
+O instalador **v0.5.0 não possui assinatura digital Authenticode**. Essa funcionalidade foi adiada; portanto, o Windows pode apresentar avisos de reputação ou confirmação. Não desative as proteções do Windows para instalar o aplicativo.
 
 O SHA-256 permite verificar a integridade dos bytes baixados, mas **não substitui uma assinatura digital que autentique o desenvolvedor**. Baixe sempre pelo repositório oficial e confira os arquivos publicados.
 
