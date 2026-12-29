@@ -1,0 +1,244 @@
+[
+  {
+    "package": "BlackSharp.Core",
+    "version": "1.0.7",
+    "license": "MPL-2.0",
+    "copyright": "Florian K."
+  },
+  {
+    "package": "CommunityToolkit.Mvvm",
+    "version": "8.4.0",
+    "license": "MIT",
+    "copyright": "(c) .NET Foundation and Contributors. All rights reserved."
+  },
+  {
+    "package": "DiskInfoToolkit",
+    "version": "1.1.2",
+    "license": "MPL-2.0",
+    "copyright": "Florian K."
+  },
+  {
+    "package": "HidSharp",
+    "version": "2.6.4",
+    "license": "LICENSE.txt",
+    "copyright": "Copyright 2010-2025 James Bellinger"
+  },
+  {
+    "package": "LibreHardwareMonitorLib",
+    "version": "0.9.6",
+    "license": "MPL-2.0",
+    "copyright": "LibreHardwareMonitor"
+  },
+  {
+    "package": "Microsoft.Data.Sqlite",
+    "version": "10.0.0",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "Microsoft.Data.Sqlite.Core",
+    "version": "10.0.0",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "Microsoft.Extensions.DependencyInjection.Abstractions",
+    "version": "8.0.2",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "Microsoft.Extensions.Logging.Abstractions",
+    "version": "8.0.3",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "Mono.Posix.NETStandard",
+    "version": "1.0.0",
+    "license": null,
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "PDFsharp",
+    "version": "6.2.4",
+    "license": "MIT",
+    "copyright": "© 2026 empira"
+  },
+  {
+    "package": "PDFsharp-MigraDoc",
+    "version": "6.2.4",
+    "license": "MIT",
+    "copyright": "© 2026 empira"
+  },
+  {
+    "package": "RAMSPDToolkit-NDD",
+    "version": "1.4.2",
+    "license": "MPL-2.0",
+    "copyright": "Florian K."
+  },
+  {
+    "package": "runtime.android-arm.runtime.native.System.IO.Ports",
+    "version": "10.0.3",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "runtime.android-arm64.runtime.native.System.IO.Ports",
+    "version": "10.0.3",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "runtime.android-x64.runtime.native.System.IO.Ports",
+    "version": "10.0.3",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "runtime.android-x86.runtime.native.System.IO.Ports",
+    "version": "10.0.3",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "runtime.linux-arm.runtime.native.System.IO.Ports",
+    "version": "10.0.3",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "runtime.linux-arm64.runtime.native.System.IO.Ports",
+    "version": "10.0.3",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "runtime.linux-bionic-arm64.runtime.native.System.IO.Ports",
+    "version": "10.0.3",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "runtime.linux-bionic-x64.runtime.native.System.IO.Ports",
+    "version": "10.0.3",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "runtime.linux-musl-arm.runtime.native.System.IO.Ports",
+    "version": "10.0.3",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "runtime.linux-musl-arm64.runtime.native.System.IO.Ports",
+    "version": "10.0.3",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "runtime.linux-musl-x64.runtime.native.System.IO.Ports",
+    "version": "10.0.3",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "runtime.linux-x64.runtime.native.System.IO.Ports",
+    "version": "10.0.3",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "runtime.maccatalyst-arm64.runtime.native.System.IO.Ports",
+    "version": "10.0.3",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "runtime.maccatalyst-x64.runtime.native.System.IO.Ports",
+    "version": "10.0.3",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "runtime.native.System.IO.Ports",
+    "version": "10.0.3",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "runtime.osx-arm64.runtime.native.System.IO.Ports",
+    "version": "10.0.3",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "runtime.osx-x64.runtime.native.System.IO.Ports",
+    "version": "10.0.3",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "SQLitePCLRaw.bundle_e_sqlite3",
+    "version": "2.1.14",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2014-2024 SourceGear, LLC"
+  },
+  {
+    "package": "SQLitePCLRaw.core",
+    "version": "2.1.14",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2014-2024 SourceGear, LLC"
+  },
+  {
+    "package": "SQLitePCLRaw.lib.e_sqlite3",
+    "version": "2.1.14",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2014-2024 SourceGear, LLC"
+  },
+  {
+    "package": "SQLitePCLRaw.provider.e_sqlite3",
+    "version": "2.1.14",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2014-2024 SourceGear, LLC"
+  },
+  {
+    "package": "System.IO.FileSystem.AccessControl",
+    "version": "5.0.0",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "System.IO.Ports",
+    "version": "10.0.3",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "System.Management",
+    "version": "10.0.2",
+    "license": "MIT",
+    "copyright": "© Microsoft Corporation. All rights reserved."
+  },
+  {
+    "package": "Microsoft.NETCore.App.Runtime.win-x64",
+    "version": "10.0.16",
+    "license": "MIT; bundled third-party notices",
+    "copyright": ".NET Foundation and contributors"
+  },
+  {
+    "package": "Microsoft.WindowsDesktop.App.Runtime.win-x64",
+    "version": "10.0.16",
+    "license": "MIT; bundled third-party notices",
+    "copyright": ".NET Foundation and contributors"
+  },
+  {
+    "package": "PawnIO",
+    "version": "2.2.0",
+    "source": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
+    "sha256": "1f519a22e47187f70a1379a48ca604981c4fcf694f4e65b734aaa74a9fba3032",
+    "publisher": "namazso.eu",
+    "distribution": "optional download from upstream with user consent"
+  }
+]

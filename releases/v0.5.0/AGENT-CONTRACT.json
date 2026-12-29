@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "client": "WSystemX embedded C# agent",
+  "version": "0.5.0",
+  "legacyTelemetry": "/api/v1/telemetry",
+  "optionalInventory": "/api/v2/agent/inventory",
+  "optionalDiagnostics": "/api/v2/agent/diagnostics",
+  "operations": [
+    "diagnostics",
+    "health",
+    "drivers",
+    "smart",
+    "safe-cleanup",
+    "integrity"
+  ],
+  "consent": "session enablement plus explicit local confirmation per operation",
+  "arbitraryCommands": false,
+  "legacyPythonAgent": "v1 remains supported; no unattended remote maintenance",
+  "centralDeployment": "not deployed to production by this release"
+}

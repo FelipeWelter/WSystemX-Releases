@@ -1,0 +1,17 @@
+{
+  "result": "passed",
+  "previous": "0.5.0-beta.2",
+  "candidate": "0.5.0",
+  "candidateDllSha256": "0ACD1C70D5DFA1EB607D59B4C8C421AFE68A7F3AC7C08542D19D4DC98DF78D34",
+  "cleanInstall": true,
+  "registration": "{{2B879311-643E-4FDF-9135-F56B752E87BA}",
+  "isolatedIdentity": true,
+  "privilege": "per-user test fixture",
+  "coreServiceChanged": false,
+  "interrupted": true,
+  "recovered": true,
+  "sqlitePreserved": true,
+  "preferencesPreserved": true,
+  "stableRegistrationPreserved": true,
+  "limitations": "The production machine-wide identity, UAC and reboot remain separate physical checks."
+}

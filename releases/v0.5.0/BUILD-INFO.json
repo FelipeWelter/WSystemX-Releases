@@ -1,0 +1,14 @@
+{
+  "sourceCommit": "3cd40eb0a36c7195ef3e8370ec1605314f50af49",
+  "product": "WSystemX",
+  "version": "0.5.0",
+  "collector": "PresentMon 2.3.1",
+  "installer": "WSystemX-v0.5.0-win-x64-Setup.exe",
+  "sha256": "28b3c5eb78b3e6b0aceea19f08b085fa5154ab7689010ec66f42b1ccacd7c353",
+  "size": 112983673,
+  "compilation": "succeeded",
+  "packaging": "succeeded",
+  "tests": "passed",
+  "signed": false,
+  "authenticode": "NotSigned"
+}
