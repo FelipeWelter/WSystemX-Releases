@@ -1,5 +1,7 @@
 name: Publish validated WSystemX 0.5.0
 on:
+  repository_dispatch:
+    types: [publish-validated-v050]
   workflow_dispatch:
     inputs:
       installer_url:
@@ -25,7 +27,7 @@ jobs:
           persist-credentials: false
       - name: Fetch and verify the approved installer
         env:
-          INSTALLER_URL: ${{ inputs.installer_url }}
+          INSTALLER_URL: ${{ inputs.installer_url || github.event.client_payload.installer_url }}
         run: |
           python - <<'PY'
           import os, json, hashlib, urllib.parse, urllib.request
